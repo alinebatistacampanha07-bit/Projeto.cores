@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa de cores</title>
+</head>
+<body>
+    <header>
+        <h1>Cores</h1>
+        <nav>
+            <a href="">Exemplo de cores</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Hexadecimal (#RRGGBB)</h2>
+            <p>Digite um valor Hexadecimal (ex: <code>#ff0000</code>, <code>#00ff00</code>);</p>
+            <input type="text" id="hexInput" placeholder="#000000">
+            <div class="caixa" id="hexBox"></div>
+        </section>
+
+        <!-- RGB -->
+         <section> 
+            <h2>RGB</h2>
+            <p>Digite valores RGB (ex: <code>rgb(255,0,0)</code>);</p>
+            <input type="text" id="rgbInput" placeholder="#rgb(0,0,0)">
+            <div class="caixa" id="rgbBox"></div>
+         </section>
+
+         <!-- RGBA -->
+          <section>
+            <h2>RGBA (com transparencia)</h2>
+            <p>Digite valores RGBA (ex: <code>rgba(255,0,0,0,0.5)</code>);</p>
+            <input type="text" id="rgbaInput" placeholder="#rgba(0,0,0,0.5)">
+            <div class="caixa" id="rgbaBox"></div>
+          </section>
+
+          <!-- HSL -->
+           <section>
+            <h2>HSL (hue, saturation, ligthness)</h2>
+            <p>Digite valores HSL (ex: <code>hsl(120,100%,50%)</code>);</p>
+            <input type="text" id="hslInput" placeholder="#hsl(0,0%,0%)">
+            <div class="caixa" id="hslBox"></div>
+           </section>
+
+           <!-- HSLA -->
+            <section>
+            <h2>HSLA (com transparencia) </h2>
+            <p>Digite valores HSLA (ex: <code>hsla(120,100%,50%,0.3)</code>);</p>
+            <input type="text" id="hslaInput" placeholder="#hsla(0,0%,0%,0.5)">
+            <div class="caixa" id="hsla"></div>
+            </section>
+    </main>
+</body>
+</html>
